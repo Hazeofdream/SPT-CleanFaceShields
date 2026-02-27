@@ -26,11 +26,12 @@
 
   <PropertyGroup>
     <AssemblySearchPaths>
-      ..\..\BepInEx\core;
-      ..\..\BepInEx\plugins\spt;
-      ..\..\EscapeFromTarkov_Data\Managed;
-      $(ReferencePath);
-    </AssemblySearchPaths>
+		..\..\..\BepInEx\core;
+		..\..\..\BepInEx\plugins\spt;
+		..\..\..\EscapeFromTarkov_Data\Managed;
+		..\spt\ConfigurationManager;
+		$(ReferencePath);
+	</AssemblySearchPaths>
   </PropertyGroup>
 
   <ItemGroup>
