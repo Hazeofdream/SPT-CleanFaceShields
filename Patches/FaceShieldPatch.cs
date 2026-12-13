@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 using SPT.Reflection.Patching;
 using UnityEngine;
 
@@ -9,15 +9,15 @@ internal class FaceShieldPatch : ModulePatch
     protected override MethodBase GetTargetMethod()
     {
         return typeof(VisorEffect).GetMethod(
-            "method_2",
+            nameof(VisorEffect.SetDefault),
             BindingFlags.Instance | BindingFlags.Public | BindingFlags.DeclaredOnly);
     }
 
     [PatchPrefix]
     static bool Prefix(VisorEffect __instance)
     {
-        Material material = __instance.method_4();
-        material.SetTexture("_GlassDamageTex", __instance.method_0());
+        Material material = __instance.GetMaterial();
+        material.SetTexture("_GlassDamageTex", __instance.GetOrCreateGlassRenderTexture());
         return false;
     }
 }
