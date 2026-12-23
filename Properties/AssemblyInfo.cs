@@ -8,7 +8,7 @@ using CleanFaceShields;
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("CleanFaceShields")]
 [assembly: AssemblyCopyright("© penguingreentea 2024-2025")]
-[assembly: AssemblyTrademark("SPT 4.0.12, EFT 0.16.1.3.35392")]
+[assembly: AssemblyTrademark("SPT 5.0.0, EFT 1.3.5.48982")]
 [assembly: AssemblyCulture("")]
 
 [assembly: ComVisible(false)]
